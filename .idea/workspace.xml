@@ -1,0 +1,139 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project version="4">
+  <component name="AutoImportSettings">
+    <option name="autoReloadType" value="SELECTIVE" />
+  </component>
+  <component name="ChangeListManager">
+    <list default="true" id="c8f08d54-30c4-46a7-8213-3887f643c0fb" name="Changes" comment="ed_01 lab03">
+      <change afterPath="$PROJECT_DIR$/src/Lab03.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/RPGcharacters.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/Shield.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/Sword.java" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/../lab02/src/AirPurifier.java" beforeDir="false" afterPath="$PROJECT_DIR$/../lab02/src/AirPurifier.java" afterDir="false" />
+    </list>
+    <option name="SHOW_DIALOG" value="false" />
+    <option name="HIGHLIGHT_CONFLICTS" value="true" />
+    <option name="HIGHLIGHT_NON_ACTIVE_CHANGELIST" value="false" />
+    <option name="LAST_RESOLUTION" value="IGNORE" />
+  </component>
+  <component name="FileTemplateManagerImpl">
+    <option name="RECENT_TEMPLATES">
+      <list>
+        <option value="Class" />
+      </list>
+    </option>
+  </component>
+  <component name="Git.Settings">
+    <option name="RECENT_GIT_ROOT_PATH" value="$PROJECT_DIR$" />
+    <option name="ROOT_SYNC" value="SYNC" />
+  </component>
+  <component name="NextEditCompletionFeaturesState">
+    <decayedCancelled>
+      <entry key="MS100" value="1.0000000044609558" />
+      <entry key="MS500" value="1.0219236007224555" />
+      <entry key="S2" value="1.61067524537217" />
+      <entry key="S5" value="2.884311679616944" />
+      <entry key="S10" value="4.353871302464903" />
+      <entry key="S30" value="7.269553270755154" />
+      <entry key="S60" value="9.690997466073142" />
+      <entry key="M2" value="12.293947306502112" />
+      <entry key="M5" value="17.232150078587576" />
+      <entry key="M10" value="24.41201419495482" />
+      <entry key="M15" value="31.382111188562426" />
+      <entry key="M30" value="50.508421587005635" />
+      <entry key="H1" value="83.16221970691545" />
+      <entry key="H2" value="131.86955825505686" />
+      <entry key="H4" value="182.63578175445082" />
+      <entry key="D1" value="253.92776011339788" />
+      <entry key="W1" value="270.15443766427893" />
+    </decayedCancelled>
+    <decayedSelected>
+      <entry key="MS100" value="0.0" />
+      <entry key="MS500" value="9.353298091323696E-202" />
+      <entry key="S2" value="5.530204533589895E-51" />
+      <entry key="S5" value="7.890353806198415E-21" />
+      <entry key="S10" value="8.882767572789642E-11" />
+      <entry key="S30" value="4.4909465546356383E-4" />
+      <entry key="S60" value="0.02347644276106245" />
+      <entry key="M2" value="0.22836512931195946" />
+      <entry key="M5" value="1.4775547476283004" />
+      <entry key="M10" value="3.3655689530264015" />
+      <entry key="M15" value="4.758819708007791" />
+      <entry key="M30" value="8.087550520937857" />
+      <entry key="H1" value="15.55532628120312" />
+      <entry key="H2" value="30.469791844042685" />
+      <entry key="H4" value="48.15652809249954" />
+      <entry key="D1" value="74.69232194037727" />
+      <entry key="W1" value="80.90532247394792" />
+    </decayedSelected>
+    <decayedShown>
+      <entry key="MS100" value="0.0027241087271594826" />
+      <entry key="MS500" value="0.3123798279321118" />
+      <entry key="S2" value="1.1725227965678902" />
+      <entry key="S5" value="2.5130305352271" />
+      <entry key="S10" value="4.072521322797442" />
+      <entry key="S30" value="7.133996808822801" />
+      <entry key="S60" value="9.634949477059925" />
+      <entry key="M2" value="12.473135888240458" />
+      <entry key="M5" value="18.669236254149027" />
+      <entry key="M10" value="27.738108115076315" />
+      <entry key="M15" value="36.1032537435012" />
+      <entry key="M30" value="58.562313496210194" />
+      <entry key="H1" value="98.68805972509598" />
+      <entry key="H2" value="162.3151378828565" />
+      <entry key="H4" value="230.7752765677517" />
+      <entry key="D1" value="328.6160925168644" />
+      <entry key="W1" value="351.05915284178195" />
+    </decayedShown>
+  </component>
+  <component name="ProjectColorInfo"><![CDATA[{
+  "associatedIndex": 5,
+  "fromUser": false
+}]]></component>
+  <component name="ProjectId" id="3MpCdo17HJzkramVraInopSFh09" />
+  <component name="ProjectViewState">
+    <option name="hideEmptyMiddlePackages" value="true" />
+    <option name="showLibraryContents" value="true" />
+  </component>
+  <component name="PropertiesComponent"><![CDATA[{
+  "keyToString": {
+    "Application.Lab03.executor": "Run",
+    "ModuleVcsDetector.initialDetectionPerformed": "true",
+    "RunOnceActivity.ShowReadmeOnStart": "true",
+    "RunOnceActivity.git.unshallow": "true",
+    "RunOnceActivity.typescript.service.memoryLimit.init": "true",
+    "git-widget-placeholder": "main",
+    "kotlin-language-version-configured": "true",
+    "last_opened_file_path": "C:/Com/ComputerM2_2/261200/lab03",
+    "node.js.detected.package.eslint": "true",
+    "node.js.detected.package.tslint": "true",
+    "node.js.selected.package.eslint": "(autodetect)",
+    "node.js.selected.package.tslint": "(autodetect)",
+    "nodejs_package_manager_path": "npm"
+  }
+}]]></component>
+  <component name="SharedIndexes">
+    <attachedChunks>
+      <set>
+        <option value="bundled-jdk-30f59d01ecdd-ac68fc9d2b05-intellij.indexing.shared.core-IU-263.7307.200" />
+      </set>
+    </attachedChunks>
+  </component>
+  <component name="TaskManager">
+    <task active="true" id="Default" summary="Default task">
+      <changelist id="c8f08d54-30c4-46a7-8213-3887f643c0fb" name="Changes" comment="" />
+      <created>1796038211869</created>
+      <option name="number" value="Default" />
+      <option name="presentableId" value="Default" />
+      <updated>1796038211869</updated>
+    </task>
+    <servers />
+  </component>
+  <component name="TypeScriptGeneratedFilesManager">
+    <option name="version" value="3" />
+  </component>
+  <component name="VcsManagerConfiguration">
+    <MESSAGE value="ed_01 lab03" />
+    <option name="LAST_COMMIT_MESSAGE" value="ed_01 lab03" />
+  </component>
+</project>
