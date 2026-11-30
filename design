@@ -1,0 +1,39 @@
+เริ่มจากคิดว่า ต้องสร้าง class อะไรบ้างจากโจทย์ โดยมี 4 class คือ
+public class Sword  - เก็บข้อมูล level damage ไว้ และมีฟังก์ชันภายในดังนี้
+    static private double baseDamage = 10; - เก็บดาเมจเริ่มต้นของดาบมีค่าเป็น 10
+    public Sword()  - กำหนดค่าของ Sword ทั้ง  level และ damage
+    public void uplevelSword()  - uplevel ของ Sword ซึ้งจะเรียกใช้ getDamageSword() อีกที
+    public void showStetusSword()  - เรียกใช้เพื่อ showStetus ของ Sword ทั้ง  level และ damage
+    public double getDamageSword()  - เรียกใช้เพื่อ ส่งค่า damage ของ Sword โดย พลังโจมตีของดาบ = baseDamage * (1 + 0.1 * level)
+    public double getSpeedSword(double baseSpeed) - รับ baseSpeed ของ characters เพื่อนำมาคำนวนส่งความเร็วที่ลดเมื่อถือดาบ โดย การลดความเร็ว = baseSpeed * (0.1 + 0.04 * level)
+
+public class Shield - เก็บข้อมูล level defense ไว้ และมีฟังก์ชันภายในดังนี้
+    static private double baseDefense = 20; - เก็บ baseDefense เริ่มต้นของดาบมีค่าเป็น 20
+    public Shield() - กำหนดค่าของ Shield ทั้ง  level และ defense
+    public void uplevelShield() - uplevel ของ Shield ซึ้งจะเรียกใช้ getdefenseshield() อีกที
+    public void showStetusShield() - เรียกใช้เพื่อ showStetus ของ Shield ทั้ง  level และ defense
+    public double getdefenseshield()  - เรียกใช้เพื่อ ส่งค่า damage ของ Sword โดย พลังป้องกันของโล่ = baseDefense * (1 + 0.05 * level)
+    public double getSpeedShield(double baseSpeed) - รับ baseSpeed ของ characters เพื่อนำมาคำนวนส่งความเร็วที่ลดเมื่อถือโล่ โดย การลดความเร็ว = baseSpeed * (0.1 + 0.08 * level)
+
+public class RPGcharacters - เก็บข้อมูล name hp  mana level damage defense speed sword shield ไว้ และมีฟังก์ชันภายในดังนี้
+    static private double basedamage = 5;   - เก็บ basedamage เริ่มต้นของ RPGcharacters มีค่าเป็น 5
+    static private double basedefense = 0;  - เก็บ basedefense เริ่มต้นของ RPGcharacters มีค่าเป็น 0
+    static private double basespeed = 20;   - เก็บ basespeed เริ่มต้นของ RPGcharacters มีค่าเป็น 20
+    public RPGcharacters(String name) - กำหนดค่าของ name hp  mana damage defense speed
+    public double maxHP() - คำนวน maxHP โดย HP สูงสุด = 100 + 10 * เลเวล
+    public int maxMana() - คำนวน maxMana โดย มานาสูงสุด = 50 + 2 * เลเวล
+    public double maxSpeed() - คำนวน maxSpeed โดย ความเร็วในการวิ่งสูงสุด = basespeed * (0.1 + 0.03 * เลเวล)
+    public void updateStats() - updateStats characters ทั้ง damage speed defense
+      public void equipSword(Sword sword) - เรียกใช้เพื่อให้ characters ถือดาบ และเรียกใช้ updateStats อีกที
+      public void equipShield(Shield shield) - เรียกใช้เพื่อให้ characters ถือโล่ และเรียกใช้ updateStats อีกที
+      public void removelSword() - เรียกใช้เพื่อให้ characters ลบดาบ และเรียกใช้ updateStats อีกที
+      public void removelShield() - เรียกใช้เพื่อให้ characters ลบโล่ และเรียกใช้ updateStats อีกที
+      public void upLevelSword(Sword sword) - เรียกใช้เพื่อ upLevel ของ Sword และเรียกใช้ updateStats อีกที
+      public void upLevelShield(Shield shield) - เรียกใช้เพื่อ upLevel ของ Shield และเรียกใช้ updateStats อีกที
+    public void levelUp() - upLevel  characters
+** การ upLevel จะอัพทีละ 1 ทุกๆการเรียกใช้
+    public void attack(RPGcharacters target) - รับ characters ที่ถูกโจมตี และเรียกใช้ takeDamage อีกที
+    public void takeDamage(double Damage) - คำนวนดาเมจที่ characters ได้รับ
+    public void showStetus() - showStetus ของ characters
+    public void showStetusitem() - - showStetus item ของ characters
+public class Lab03 - ทดสอบโค้ต
